@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Manish Parab 👋
 
-<!--
-**MANISHPARAB12/MANISHPARAB12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MERN Stack Developer | React.js | Node.js | MongoDB
 
-Here are some ideas to get you started:
+I'm a BCA graduate and aspiring software developer from Mumbai, India.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build responsive web applications and full-stack projects using modern JavaScript technologies.
+
+### 🚀 Technical Skills
+
+- **Frontend:** HTML, CSS, JavaScript, React.js, Redux Toolkit, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, VS Code, Postman
+
+### 💻 Featured Projects
+
+**1. TeamFlow – Team Management Application**
+- Organization and team management
+- Task and project management
+- Authentication and notifications
+- MERN stack
+
+**2. Invoice Generator**
+- Create and download invoices
+- PDF storage using MongoDB GridFS
+- User authentication
+
+**3. E-Library Management System**
+- Book listing and management
+- Borrowing functionality
+- React.js
+
+### 📊 GitHub Activity
+
+Check out my repositories and contributions below.
+
+### 📫 Connect With Me
+
+- LinkedIn: YOUR_LINKEDIN_URL
+- Portfolio: YOUR_PORTFOLIO_URL
+- Email: YOUR_EMAIL
