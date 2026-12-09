@@ -60,6 +60,9 @@ const manish = {
 
 ---
 
+
+<!-- =============== FEATURED PROJECTS =============== -->
+
 ## 🚀 Featured Projects
 
 <table>
@@ -74,6 +77,7 @@ const manish = {
         Organization management, teams, projects, tasks and notifications.
       </p>
     </td>
+
     <td width="50%" valign="top">
       <h3 align="center">⚡ FileShare</h3>
       <p align="center">File Sharing Application</p>
@@ -84,10 +88,13 @@ const manish = {
         Upload, share and download files.
       </p>
       <p align="center">
-        <a href="https://github.com/MANISHPARAB12/FileShare">View Repository</a>
+        <a href="https://github.com/MANISHPARAB12/FileShare">
+          View Repository →
+        </a>
       </p>
     </td>
   </tr>
+
   <tr>
     <td width="50%" valign="top">
       <h3 align="center">🧾 Invoice Generator</h3>
@@ -99,21 +106,30 @@ const manish = {
         Invoice creation, PDF generation and storage.
       </p>
       <p align="center">
-        <a href="https://github.com/MANISHPARAB12/Invoice-Generator">View Repository</a>
+        <a href="https://github.com/MANISHPARAB12/Invoice-Generator">
+          View Repository →
+        </a>
       </p>
     </td>
+
     <td width="50%" valign="top">
       <h3 align="center">📚 E-Library</h3>
       <p align="center">Library Management Application</p>
       <p align="center">
-        React.js · JavaScript
+        React.js · JavaScript · json-server
       </p>
       <p align="center">
-        Book browsing and borrowing functionality.
+        Book browsing, borrowing and personal book management.
+      </p>
+      <p align="center">
+        <a href="YOUR_ELIBRARY_GITHUB_URL">
+          View Repository →
+        </a>
       </p>
     </td>
   </tr>
 </table>
+
 
 ---
 
