@@ -42,6 +42,7 @@ const manish = {
 
     currentlyWorkingOn: "TeamFlow",
     currentlyLearning: ["Next.js", "Advanced React"],
+
     interests: [
         "Frontend Development",
         "Full Stack Development",
@@ -60,13 +61,11 @@ const manish = {
 
 ---
 
-
-<!-- =============== FEATURED PROJECTS =============== -->
-
 ## 🚀 Featured Projects
 
 <table>
   <tr>
+    <!-- TEAMFLOW -->
     <td width="50%" valign="top">
       <h3 align="center">🔥 TeamFlow</h3>
       <p align="center">Team Management Application</p>
@@ -76,8 +75,14 @@ const manish = {
       <p align="center">
         Organization management, teams, projects, tasks and notifications.
       </p>
+      <p align="center">
+        <a href="YOUR_TEAMFLOW_GITHUB_URL">
+          View Repository →
+        </a>
+      </p>
     </td>
 
+    <!-- FILESHARE -->
     <td width="50%" valign="top">
       <h3 align="center">⚡ FileShare</h3>
       <p align="center">File Sharing Application</p>
@@ -85,7 +90,7 @@ const manish = {
         React.js · Node.js · Cloudinary
       </p>
       <p align="center">
-        Upload, share and download files.
+        Upload, share and download files with a simple sharing system.
       </p>
       <p align="center">
         <a href="https://github.com/MANISHPARAB12/FileShare">
@@ -96,6 +101,7 @@ const manish = {
   </tr>
 
   <tr>
+    <!-- INVOICE GENERATOR -->
     <td width="50%" valign="top">
       <h3 align="center">🧾 Invoice Generator</h3>
       <p align="center">MERN Invoice Application</p>
@@ -103,7 +109,7 @@ const manish = {
         React.js · Express.js · MongoDB
       </p>
       <p align="center">
-        Invoice creation, PDF generation and storage.
+        Create invoices, generate PDF documents and store invoices for future downloads.
       </p>
       <p align="center">
         <a href="https://github.com/MANISHPARAB12/Invoice-Generator">
@@ -112,6 +118,7 @@ const manish = {
       </p>
     </td>
 
+    <!-- E-LIBRARY -->
     <td width="50%" valign="top">
       <h3 align="center">📚 E-Library</h3>
       <p align="center">Library Management Application</p>
@@ -119,7 +126,7 @@ const manish = {
         React.js · JavaScript · json-server
       </p>
       <p align="center">
-        Book browsing, borrowing and personal book management.
+        Browse books, borrow books and manage personal book collections.
       </p>
       <p align="center">
         <a href="YOUR_ELIBRARY_GITHUB_URL">
@@ -130,13 +137,13 @@ const manish = {
   </tr>
 </table>
 
-
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MANISHPARAB12&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=06B6D4&text_color=FFFFFF" />
+
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MANISHPARAB12&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=FFFFFF" />
 </p>
 
@@ -168,6 +175,7 @@ const manish = {
   <a href="https://github.com/MANISHPARAB12">
     <img src="https://img.shields.io/badge/GitHub-181B2C?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+
   <a href="YOUR_LINKEDIN_URL">
     <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
